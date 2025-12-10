@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Tani 🌻</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fff7d9;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    img {
+      width: 220px;
+      height: auto;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    h1 {
+      margin-top: 15px;
+      font-size: 36px;
+      color: #e6a300;
+      font-weight: 700;
+      animation: fadeIn 2.2s ease-in-out;
+    }
+
+    h2 {
+      margin-top: 10px;
+      color: #b8860b;
+      font-size: 20px;
+      max-width: 330px;
+      line-height: 1.5;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Falling petals */
+    .petal {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: #ffeb99;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: fall 6s linear infinite;
+    }
+
+    @keyframes fall {
+      from { transform: translateY(-50px) rotate(0deg); }
+      to { transform: translateY(120vh) rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Falling petals -->
+  <script>
+    for (let i = 0; i < 18; i++) {
+      let petal = document.createElement("div");
+      petal.className = "petal";
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.animationDelay = Math.random() * 5 + "s";
+      petal.style.background = ["#fff2a8", "#ffe680", "#ffedb3"][Math.floor(Math.random() * 3)];
+      document.body.appendChild(petal);
+    }
+  </script>
+
+  <div class="container">
+    <img src="https://imgs.search.brave.com/9WwbCS5LdwdPCYX0jUMsCu66ZrmugICSVq85uKEX8B8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMDIv/MjA5LzgyNS9zbWFs/bC9zdW5mbG93ZXIt/b24tYmx1ZS1za3kt/YmFja2dyb3VuZC13/aXRoLWNsb3Vkcy1w/aG90by5qcGc" alt="Sunflower" />
+    
+    <h1>Tani 🌻</h1>
+
+    <h2>
+      I know today was exhausting…  
+      so here’s a sunflower to remind you  
+      how bright, warm, and lovable you really are.  
+      You deserve rest and all the softness in the world 💛
+    </h2>
+  </div>
+
+</body>
+</html>
